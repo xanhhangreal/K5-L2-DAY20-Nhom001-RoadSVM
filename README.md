@@ -10,11 +10,10 @@ Thư mục nộp hiện có 10 video và 200 frame. Data lead xác minh nguồn,
 | Annotator B kiêm pre-label | Chạy thử một clip, kiểm 10 track đầu, gán hai overlap và clip riêng | prelabel_report.md, CVAT XML bản B |
 | Reviewer | Kiểm chéo, đo IAA trên các bản độc lập, chốt team-gold và kiểm QC2 | iaa_report.md, team-gold XML, qc2_sheet.csv, decision.md |
 | Guideline owner | Đối chiếu Road v2.0, tổ chức gán thử, quản lý form và tổng hợp bài nộp | guideline v0/v1, edge_cases.csv, changelog.md, present.pdf |
-| Annotator C nếu nhóm 5 người | Gán hai overlap và clip riêng | CVAT XML bản C |
 
-Sau khi chốt overlap, sắp 8 clip riêng theo mã tăng dần. Nếu có 5 người, chia lần lượt A/B/C/Reviewer/Guideline owner theo số lượng 2/2/2/1/1. Nếu có 4 người, chia A/B/Reviewer/Guideline owner theo 3/3/1/1. Reviewer kiểm clip của người khác. Mỗi annotator có bản CVAT riêng cho mỗi overlap. Những người giữ vai Reviewer và Guideline owner chỉ phụ trách clip riêng trong vòng 1.
+Sau khi chốt overlap, sắp 8 clip riêng theo mã tăng dần. Chia lần lượt A/B/Reviewer/Guideline owner theo số lượng 3/3/1/1. Reviewer kiểm clip của người khác. Mỗi annotator có bản CVAT riêng cho mỗi overlap. Những người giữ vai Reviewer và Guideline owner chỉ phụ trách clip riêng trong vòng 1.
 
-Vòng 2, A chuyển sang Reviewer, Reviewer sang Guideline owner, Guideline owner sang vai annotator. B và C (nếu có) đổi sang kiểm chéo hoặc đối chiếu bằng chứng theo điều phối của Reviewer mới. Chốt guideline v1 theo form đã duyệt, sửa các track ảnh hưởng và đo lại trên đúng hai clip với cùng cách tính.
+Vòng 2, A chuyển sang Reviewer, Reviewer sang Guideline owner, Guideline owner sang vai annotator. B chuyển sang kiểm chéo và đối chiếu bằng chứng theo điều phối của Reviewer mới. Chốt guideline v1 theo form đã duyệt, sửa các track ảnh hưởng và đo lại trên đúng hai clip với cùng cách tính.
 
 ## Mốc bàn giao
 
