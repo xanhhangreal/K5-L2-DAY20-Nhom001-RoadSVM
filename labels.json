@@ -87,7 +87,6 @@
           "red",
           "yellow",
           "green",
-          "off",
           "unknown"
         ]
       },
@@ -99,7 +98,6 @@
         "values": [
           "vehicle",
           "pedestrian",
-          "beacon"
         ]
       },
       {
