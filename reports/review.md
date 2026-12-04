@@ -23,3 +23,7 @@
 [Phiếu QC từng mẫu](../qc/qc2_sheet.csv) · [Danh sách lỗi](../qc/edge_cases.csv) · [Kiểm kê XML và SHA-256](../qc/export_inventory.csv) · [Trạng thái đồng thuận](iaa_report.md) · [Đánh giá pre-label](prelabel_report.md).
 
 Ảnh đối chiếu nội bộ nằm tại evidence/qc_updated ở máy nhóm. Các lỗi hình học bên trên có quy tắc trong v0. Khi xét v1, ưu tiên làm rõ ranh vùng lái lúc xe che, thời điểm đặt outside khi biển khuất và cách tách bộ đếm khỏi cụm đèn. Mã phê duyệt, chỉ số sau sửa và kết quả kiểm lại phải lấy từ vòng thực hành tương ứng.
+
+### Kết quả xử lý overlap tự động
+
+Đã xử lý 40/40 frame ở v09 và v10, tổng 300 track. Trong 186 hộp đèn của export và 124 hộp YOLO, có 50 cặp khớp ở IoU ≥ 0,5 (F1 gộp 0,3226). Đã xuất hai XML để duyệt và nhật ký 23 đề xuất màu cho v10. Đây là đối chiếu hai nguồn dự đoán. Quyết định toàn lô vẫn là Rework theo mẫu QC 72 nhãn. Xem phương pháp và số liệu theo clip trong [báo cáo đồng thuận](iaa_report.md).
