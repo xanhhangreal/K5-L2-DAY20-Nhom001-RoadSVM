@@ -27,3 +27,7 @@
 ### Kết quả xử lý overlap tự động
 
 Đã xử lý 40/40 frame ở v09 và v10, tổng 300 track. Trong 186 hộp đèn của export và 124 hộp YOLO, có 50 cặp khớp ở IoU ≥ 0,5 (F1 gộp 0,3226). Đã xuất hai XML để duyệt và nhật ký 23 đề xuất màu cho v10. Đây là đối chiếu hai nguồn dự đoán. Quyết định toàn lô vẫn là Rework theo mẫu QC 72 nhãn. Xem phương pháp và số liệu theo clip trong [báo cáo đồng thuận](iaa_report.md).
+
+## Phụ lục diễn tập đã hoàn thành
+
+[Báo cáo mô phỏng hai vòng](../simulation/README.md) gồm bốn tác nhân, hai clip tổng hợp, phép đo theo từng cặp và ba đề xuất guideline. Quyết định thực tế của lô là **Rework**.
