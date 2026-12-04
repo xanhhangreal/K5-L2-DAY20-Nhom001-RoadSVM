@@ -1,0 +1,12 @@
+﻿case_id,clip_id,frame_range,evidence,description,annotator_a,annotator_b,category,cr_id,resolution
+EC-5,v01,14,evidence/qc_updated/qc_9.jpg #5,Hộp khoanh bộ đếm phía trên cụm đèn.,,,A sơ bộ,,"Sửa theo v0, kiểm lại trên clip"
+EC-8,v01,2,evidence/qc_updated/qc_9.jpg #8,"Hộp chỉ bao vùng sáng, thiếu thân cụm đèn.",,,A sơ bộ,,"Sửa theo v0, kiểm lại trên clip"
+EC-11,v02,20,evidence/qc_updated/qc_18.jpg #11,Hộp nằm trên băng rôn đỏ.,,,A sơ bộ,,"Sửa theo v0, kiểm lại trên clip"
+EC-12,v02,2,evidence/qc_updated/qc_18.jpg #12,Biên vùng lái khoét quanh xe.,,,A sơ bộ,,"Sửa theo v0, kiểm lại trên clip"
+EC-15,v02,20,evidence/qc_updated/qc_18.jpg #15,Biên vùng lái khoét quanh xe.,,,A sơ bộ,,"Sửa theo v0, kiểm lại trên clip"
+EC-28,v04,8,evidence/qc_updated/qc_36.jpg #28,"Biển bị người đi xe che, hộp vẫn hiển thị trên người.",,,A sơ bộ,,"Sửa theo v0, kiểm lại trên clip"
+EC-30,v04,11,evidence/qc_updated/qc_36.jpg #30,Hộp biển nằm trên vùng bị che hoàn toàn.,,,A sơ bộ,,"Sửa theo v0, kiểm lại trên clip"
+EC-46,v06,10,evidence/qc_updated/qc_54.jpg #46,Biên vùng lái chạy theo thân xe buýt.,,,A sơ bộ,,"Sửa theo v0, kiểm lại trên clip"
+EC-51,v06,1,evidence/qc_updated/qc_54.jpg #51,Một hộp bao hai biển độc lập.,,,A sơ bộ,,"Sửa theo v0, kiểm lại trên clip"
+EC-54,v06,1,evidence/qc_updated/qc_54.jpg #54,Biên vùng lái khoét quanh xe giữa mặt đường.,,,A sơ bộ,,"Sửa theo v0, kiểm lại trên clip"
+EC-62,v07,7,evidence/qc_updated/qc_63.jpg #62,Polygon vùng lái ôm quanh ô tô ở giữa làn.,,,A sơ bộ,,"Sửa theo v0, kiểm lại trên clip"
