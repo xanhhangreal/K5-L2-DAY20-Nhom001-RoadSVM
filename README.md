@@ -1,6 +1,6 @@
 # Nhóm 001 · Road/SVM
 
-[Báo cáo chờ duyệt](reports/review.md) · [Quyết định QC](reports/decision.md) · [Cấu hình CVAT](labels.json)
+[Bản bàn giao sau duyệt](reports/final.md) · [Quyết định QC](reports/decision.md) · [Cấu hình CVAT](labels.json)
 
 Bộ thực hành gồm 10 clip giao thông Việt Nam, 20 frame/clip và 5 lớp phần tử đường.
 
@@ -26,3 +26,4 @@ Bộ thực hành gồm 10 clip giao thông Việt Nam, 20 frame/clip và 5 lớ
 Đặt frame trong frames/v01 … frames/v10 và bản XML nhận được trong anotations/ theo tên ở [bảng kiểm kê](qc/export_inventory.csv). Chạy `python scripts/qc_sample.py` với Pillow và NumPy. Script sinh bảng mẫu và ảnh đối chiếu trong evidence/qc_updated/. Phiếu QC đã chấm nằm ở qc/qc2_sheet.csv. Video, ảnh và XML gốc được lưu nội bộ.
 
 [Báo cáo mô phỏng v0 → v1](simulation/README.md)
+

@@ -1,0 +1,12 @@
+﻿sample_id,clip,frame,track,action
+5,v01,14,79,Loại track nhầm đối tượng
+8,v01,2,8,Mở hộp tới thân cụm đèn
+11,v02,20,89,Loại track nhầm đối tượng
+12,v02,2,6,Nối ranh mặt đường qua vùng xe che
+15,v02,20,6,Nối ranh mặt đường qua vùng xe che
+28,v04,8,2,Ẩn hình ở frame che hoàn toàn
+30,v04,11,9,Ẩn hình ở frame che hoàn toàn
+46,v06,10,8,Nối ranh mặt đường qua vùng xe che
+51,v06,1,10,Tách hai biển thành hai track
+54,v06,1,8,Nối ranh mặt đường qua vùng xe che
+62,v07,7,0,Nối ranh mặt đường qua vùng xe che
