@@ -97,7 +97,7 @@
         "default_value": "vehicle",
         "values": [
           "vehicle",
-          "pedestrian",
+          "pedestrian"
         ]
       },
       {
